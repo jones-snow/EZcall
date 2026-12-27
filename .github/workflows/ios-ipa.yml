@@ -132,8 +132,8 @@ jobs:
           sdk="$(plutil -extract DTSDKName raw "$app/Info.plist")"
           sdk_version="${sdk#iphoneos}"
           test "${sdk_version%%.*}" -ge 27
-          test -z "$(find "$app" -type d -name '*.lproj' ! -name en.lproj ! -name fa.lproj ! -name Base.lproj -print)"
-          for language in en fa; do
+          test -z "$(find "$app" -type d -name '*.lproj' ! -name en.lproj ! -name fa.lproj ! -name zh-Hans.lproj ! -name Base.lproj -print)"
+          for language in en fa zh-Hans; do
             vocabulary="$app/$language.lproj/AppIntentVocabulary.plist"
             test "$(plutil -extract IntentPhrases.0.IntentName raw "$vocabulary")" = INStartCallIntent
             example="$(plutil -extract IntentPhrases.0.IntentExamples.0 raw "$vocabulary")"
