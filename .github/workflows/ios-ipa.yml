@@ -142,10 +142,7 @@ jobs:
 
       - name: Package and check the unsigned IPA
         id: package
-        if: >-
-          github.event_name == 'workflow_dispatch' || inputs.package_sideload == true ||
-          (github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository &&
-           github.base_ref == 'main' && endsWith(github.head_ref, '-release'))
+        if: github.event_name != 'pull_request'
         run: |
           app="$RUNNER_TEMP/ezcallBuild/Build/Products/Release-iphoneos/ezcall.app"
           test "$(plutil -extract CFBundleDisplayName raw "$app/Info.plist")" = EasyCall
@@ -218,7 +215,7 @@ jobs:
           name: ${{ steps.package.outputs.artifact-name }}
           path: ${{ runner.temp }}/ezcall-sideload/
           if-no-files-found: error
-          retention-days: 1
+          retention-days: 7
 
       - name: Test pairing on an iPhone simulator
         timeout-minutes: 30

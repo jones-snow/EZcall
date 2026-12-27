@@ -1,39 +1,565 @@
 {
   "sourceLanguage": "en",
   "strings": {
-    "Internet only": {"localizations":{"fa":{"stringUnit":{"state":"translated","value":"فقط اینترنت"}}}},
-    "Calls and messages require Internet. Bluetooth is still used for pairing.": {"localizations":{"fa":{"stringUnit":{"state":"translated","value":"تماس و پیامک به اینترنت نیاز دارند. جفت‌سازی همچنان با بلوتوث انجام می‌شود."}}}},
-    "Join the sender’s hotspot in Settings → Wi-Fi. Its VPN may not cover connected devices.": {"extractionState":"manual","localizations":{"fa":{"stringUnit":{"state":"translated","value":"در تنظیمات وای‌فای به هات‌اسپات فرستنده وصل شوید. ممکن است دستگاه‌های متصل از VPN فرستنده استفاده نکنند."}}}},
-    "Join the sender’s hotspot and try again.": {"extractionState":"manual","localizations":{"fa":{"stringUnit":{"state":"translated","value":"به هات‌اسپات فرستنده وصل شوید و دوباره تلاش کنید."}}}},
-    "Proxy server": {"extractionState":"manual","localizations":{"fa":{"stringUnit":{"state":"translated","value":"سرور پروکسی"}}}},
-    "Proxy port": {"extractionState":"manual","localizations":{"fa":{"stringUnit":{"state":"translated","value":"درگاه پروکسی"}}}},
-    "Stop VPN sharing": {"extractionState":"manual","localizations":{"fa":{"stringUnit":{"state":"translated","value":"توقف اشتراک VPN"}}}},
-    "Get Wi-Fi proxy settings": {"extractionState":"manual","localizations":{"fa":{"stringUnit":{"state":"translated","value":"دریافت تنظیمات پروکسی وای‌فای"}}}},
-    "Enable Share VPN for HTTPS in Sharing on the sender, then join its hotspot.": {"extractionState":"manual","localizations":{"fa":{"stringUnit":{"state":"translated","value":"در بخش اشتراک‌گذاری فرستنده، اشتراک VPN برای HTTPS را فعال کنید و به هات‌اسپات آن وصل شوید."}}}},
-    "Share VPN for HTTPS": {"extractionState":"manual","localizations":{"fa":{"stringUnit":{"state":"translated","value":"اشتراک VPN برای HTTPS"}}}},
-    "In Settings → Wi-Fi → ⓘ → Configure Proxy, choose Manual. Enter the server and port without authentication. Only HTTPS apps that use the proxy are covered. Turn the proxy off when finished or after one hour.": {"extractionState":"manual","localizations":{"fa":{"stringUnit":{"state":"translated","value":"در تنظیمات وای‌فای روی ⓘ بزنید و در Configure Proxy گزینهٔ Manual را انتخاب کنید. سرور و درگاه را بدون احراز هویت وارد کنید. فقط ارتباط HTTPS برنامه‌های سازگار از پروکسی می‌گذرد. در پایان یا پس از یک ساعت پروکسی را خاموش کنید."}}}},
-    "Delivered": {"extractionState":"manual","localizations":{"fa":{"stringUnit":{"state":"translated","value":"تحویل شد"}}}},
-    "Use Sender VPN?": {"extractionState":"manual","localizations":{"fa":{"stringUnit":{"state":"translated","value":"از VPN فرستنده استفاده شود؟"}}}},
-    "Connect": {"extractionState":"manual","localizations":{"fa":{"stringUnit":{"state":"translated","value":"اتصال"}}}},
-    "EasyCall sends internet traffic and DNS through an encrypted tunnel to the paired sender and its VPN. The sender can see destinations. EasyCall does not store browsing history. This may replace an existing VPN.": {"extractionState":"manual","localizations":{"fa":{"stringUnit":{"state":"translated","value":"ایزی‌کال ترافیک اینترنت و DNS را از تونل رمزگذاری‌شده به فرستندهٔ جفت‌شده و VPN آن می‌فرستد. فرستنده می‌تواند مقصدها را ببیند. ایزی‌کال تاریخچهٔ مرور را ذخیره نمی‌کند. این اتصال ممکن است جایگزین VPN فعلی شود."}}}},
-    "Tunnel lost. Stop VPN to restore normal internet.": {"extractionState":"manual","localizations":{"fa":{"stringUnit":{"state":"translated","value":"تونل قطع شد. برای بازگشت به اینترنت عادی، VPN را متوقف کنید."}}}},
-    "Connected to Sender VPN": {"extractionState":"manual","localizations":{"fa":{"stringUnit":{"state":"translated","value":"متصل به VPN فرستنده"}}}},
-    "Updating VPN…": {"extractionState":"manual","localizations":{"fa":{"stringUnit":{"state":"translated","value":"در حال تغییر وضعیت VPN…"}}}},
-    "Connect to Sender VPN": {"extractionState":"manual","localizations":{"fa":{"stringUnit":{"state":"translated","value":"اتصال به VPN فرستنده"}}}},
-    "Check the hotspot and VPN permission, then retry.": {"extractionState":"manual","localizations":{"fa":{"stringUnit":{"state":"translated","value":"هات‌اسپات و مجوز VPN را بررسی و دوباره تلاش کنید."}}}},
-    "Connect a VPN on the sender that includes EasyCall.": {"extractionState":"manual","localizations":{"fa":{"stringUnit":{"state":"translated","value":"روی فرستنده VPN را وصل کنید و ایزی‌کال را در برنامه‌های تحت پوشش قرار دهید."}}}},
-    "Allow VPN sharing for this iPhone in Sharing on the sender.": {"extractionState":"manual","localizations":{"fa":{"stringUnit":{"state":"translated","value":"در بخش اشتراک‌گذاری فرستنده، دسترسی VPN را برای این آیفون روشن کنید."}}}},
-    "Sender VPN": {"extractionState":"manual","localizations":{"fa":{"stringUnit":{"state":"translated","value":"VPN فرستنده"}}}},
-    "Join the sender’s trusted hotspot. Turn off any manual Wi-Fi proxy before connecting.": {"extractionState":"manual","localizations":{"fa":{"stringUnit":{"state":"translated","value":"به هات‌اسپات مطمئن فرستنده وصل شوید. پیش از اتصال، پروکسی دستی وای‌فای را خاموش کنید."}}}},
-    "Call Back Reminder": {"extractionState":"manual","localizations":{"fa":{"stringUnit":{"state":"translated","value":"یادآوری تماس"}}}},
-    "Remind Me to Call Back": {"extractionState":"manual","localizations":{"fa":{"stringUnit":{"state":"translated","value":"یادآوری تماس مجدد"}}}},
-    "Reminder Time": {"extractionState":"manual","localizations":{"fa":{"stringUnit":{"state":"translated","value":"زمان یادآوری"}}}},
-    "Cancel Reminder": {"extractionState":"manual","localizations":{"fa":{"stringUnit":{"state":"translated","value":"لغو یادآوری"}}}},
-    "Allow notifications in Settings to receive a reminder.": {"extractionState":"manual","localizations":{"fa":{"stringUnit":{"state":"translated","value":"برای دریافت یادآوری، اعلان‌ها را در تنظیمات فعال کنید."}}}},
-    "Couldn’t save this reminder. Try again.": {"extractionState":"manual","localizations":{"fa":{"stringUnit":{"state":"translated","value":"ذخیرهٔ یادآوری ممکن نشد. دوباره تلاش کنید."}}}},
-    "Reminder scheduled": {"extractionState":"manual","localizations":{"fa":{"stringUnit":{"state":"translated","value":"یادآوری تنظیم شد"}}}},
-    "Save Reminder": {"extractionState":"manual","localizations":{"fa":{"stringUnit":{"state":"translated","value":"ذخیرهٔ یادآوری"}}}},
-    "Missed call": {"extractionState":"manual","localizations":{"fa":{"stringUnit":{"state":"translated","value":"تماس بی‌پاسخ"}}}}
+    "Internet only": {
+      "localizations": {
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "فقط اینترنت"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "仅互联网"
+          }
+        }
+      }
+    },
+    "Calls and messages require Internet. Bluetooth is still used for pairing.": {
+      "localizations": {
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تماس و پیامک به اینترنت نیاز دارند. جفت‌سازی همچنان با بلوتوث انجام می‌شود."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "通话和信息需要互联网。蓝牙仍用于配对。"
+          }
+        }
+      }
+    },
+    "Join the sender’s hotspot in Settings → Wi-Fi. Its VPN may not cover connected devices.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "در تنظیمات وای‌فای به هات‌اسپات فرستنده وصل شوید. ممکن است دستگاه‌های متصل از VPN فرستنده استفاده نکنند."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在“设置 → Wi-Fi”中加入发送端的热点。其 VPN 可能不覆盖已连接的设备。"
+          }
+        }
+      }
+    },
+    "Join the sender’s hotspot and try again.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "به هات‌اسپات فرستنده وصل شوید و دوباره تلاش کنید."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "加入发送端的热点后重试。"
+          }
+        }
+      }
+    },
+    "Proxy server": {
+      "extractionState": "manual",
+      "localizations": {
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "سرور پروکسی"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "代理服务器"
+          }
+        }
+      }
+    },
+    "Proxy port": {
+      "extractionState": "manual",
+      "localizations": {
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "درگاه پروکسی"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "代理端口"
+          }
+        }
+      }
+    },
+    "Stop VPN sharing": {
+      "extractionState": "manual",
+      "localizations": {
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "توقف اشتراک VPN"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "停止 VPN 共享"
+          }
+        }
+      }
+    },
+    "Get Wi-Fi proxy settings": {
+      "extractionState": "manual",
+      "localizations": {
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "دریافت تنظیمات پروکسی وای‌فای"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "获取 Wi-Fi 代理设置"
+          }
+        }
+      }
+    },
+    "Enable Share VPN for HTTPS in Sharing on the sender, then join its hotspot.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "در بخش اشتراک‌گذاری فرستنده، اشتراک VPN برای HTTPS را فعال کنید و به هات‌اسپات آن وصل شوید."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在发送端的“共享”中启用“为 HTTPS 共享 VPN”，然后加入其热点。"
+          }
+        }
+      }
+    },
+    "Share VPN for HTTPS": {
+      "extractionState": "manual",
+      "localizations": {
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اشتراک VPN برای HTTPS"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "为 HTTPS 共享 VPN"
+          }
+        }
+      }
+    },
+    "In Settings → Wi-Fi → ⓘ → Configure Proxy, choose Manual. Enter the server and port without authentication. Only HTTPS apps that use the proxy are covered. Turn the proxy off when finished or after one hour.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "در تنظیمات وای‌فای روی ⓘ بزنید و در Configure Proxy گزینهٔ Manual را انتخاب کنید. سرور و درگاه را بدون احراز هویت وارد کنید. فقط ارتباط HTTPS برنامه‌های سازگار از پروکسی می‌گذرد. در پایان یا پس از یک ساعت پروکسی را خاموش کنید."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在“设置 → Wi-Fi → ⓘ → 配置代理”中选择“手动”。输入服务器和端口，无需认证。仅覆盖使用该代理的 HTTPS App。完成后或一小时后关闭代理。"
+          }
+        }
+      }
+    },
+    "Delivered": {
+      "extractionState": "manual",
+      "localizations": {
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تحویل شد"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已送达"
+          }
+        }
+      }
+    },
+    "Use Sender VPN?": {
+      "extractionState": "manual",
+      "localizations": {
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "از VPN فرستنده استفاده شود؟"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "使用发送端 VPN？"
+          }
+        }
+      }
+    },
+    "Connect": {
+      "extractionState": "manual",
+      "localizations": {
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اتصال"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "连接"
+          }
+        }
+      }
+    },
+    "EasyCall sends internet traffic and DNS through an encrypted tunnel to the paired sender and its VPN. The sender can see destinations. EasyCall does not store browsing history. This may replace an existing VPN.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ایزی‌کال ترافیک اینترنت و DNS را از تونل رمزگذاری‌شده به فرستندهٔ جفت‌شده و VPN آن می‌فرستد. فرستنده می‌تواند مقصدها را ببیند. ایزی‌کال تاریخچهٔ مرور را ذخیره نمی‌کند. این اتصال ممکن است جایگزین VPN فعلی شود."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "EasyCall 通过加密隧道将互联网流量和 DNS 发送到配对的发送端及其 VPN。发送端可以看到目的地。EasyCall 不存储浏览记录。这可能会替换现有的 VPN。"
+          }
+        }
+      }
+    },
+    "Tunnel lost. Stop VPN to restore normal internet.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تونل قطع شد. برای بازگشت به اینترنت عادی، VPN را متوقف کنید."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "隧道已断开。停止 VPN 以恢复正常互联网。"
+          }
+        }
+      }
+    },
+    "Connected to Sender VPN": {
+      "extractionState": "manual",
+      "localizations": {
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "متصل به VPN فرستنده"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已连接到发送端 VPN"
+          }
+        }
+      }
+    },
+    "Updating VPN…": {
+      "extractionState": "manual",
+      "localizations": {
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "در حال تغییر وضعیت VPN…"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在更新 VPN…"
+          }
+        }
+      }
+    },
+    "Connect to Sender VPN": {
+      "extractionState": "manual",
+      "localizations": {
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اتصال به VPN فرستنده"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "连接到发送端 VPN"
+          }
+        }
+      }
+    },
+    "Check the hotspot and VPN permission, then retry.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "هات‌اسپات و مجوز VPN را بررسی و دوباره تلاش کنید."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "检查热点和 VPN 权限，然后重试。"
+          }
+        }
+      }
+    },
+    "Connect a VPN on the sender that includes EasyCall.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "روی فرستنده VPN را وصل کنید و ایزی‌کال را در برنامه‌های تحت پوشش قرار دهید."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在发送端连接包含 EasyCall 的 VPN。"
+          }
+        }
+      }
+    },
+    "Allow VPN sharing for this iPhone in Sharing on the sender.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "در بخش اشتراک‌گذاری فرستنده، دسترسی VPN را برای این آیفون روشن کنید."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在发送端的“共享”中允许此 iPhone 使用 VPN 共享。"
+          }
+        }
+      }
+    },
+    "Sender VPN": {
+      "extractionState": "manual",
+      "localizations": {
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "VPN فرستنده"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "发送端 VPN"
+          }
+        }
+      }
+    },
+    "Join the sender’s trusted hotspot. Turn off any manual Wi-Fi proxy before connecting.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "به هات‌اسپات مطمئن فرستنده وصل شوید. پیش از اتصال، پروکسی دستی وای‌فای را خاموش کنید."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "加入发送端受信任的热点。连接前关闭任何手动 Wi-Fi 代理。"
+          }
+        }
+      }
+    },
+    "Call Back Reminder": {
+      "extractionState": "manual",
+      "localizations": {
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "یادآوری تماس"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "回拨提醒"
+          }
+        }
+      }
+    },
+    "Remind Me to Call Back": {
+      "extractionState": "manual",
+      "localizations": {
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "یادآوری تماس مجدد"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "提醒我回拨"
+          }
+        }
+      }
+    },
+    "Reminder Time": {
+      "extractionState": "manual",
+      "localizations": {
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "زمان یادآوری"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "提醒时间"
+          }
+        }
+      }
+    },
+    "Cancel Reminder": {
+      "extractionState": "manual",
+      "localizations": {
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لغو یادآوری"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "取消提醒"
+          }
+        }
+      }
+    },
+    "Allow notifications in Settings to receive a reminder.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "برای دریافت یادآوری، اعلان‌ها را در تنظیمات فعال کنید."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在设置中允许通知以接收提醒。"
+          }
+        }
+      }
+    },
+    "Couldn’t save this reminder. Try again.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ذخیرهٔ یادآوری ممکن نشد. دوباره تلاش کنید."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无法保存此提醒。请重试。"
+          }
+        }
+      }
+    },
+    "Reminder scheduled": {
+      "extractionState": "manual",
+      "localizations": {
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "یادآوری تنظیم شد"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "提醒已定时"
+          }
+        }
+      }
+    },
+    "Save Reminder": {
+      "extractionState": "manual",
+      "localizations": {
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ذخیرهٔ یادآوری"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "保存提醒"
+          }
+        }
+      }
+    },
+    "Missed call": {
+      "extractionState": "manual",
+      "localizations": {
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تماس بی‌پاسخ"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未接来电"
+          }
+        }
+      }
+    }
   },
   "version": "1.0"
 }

@@ -3,130 +3,398 @@
   "strings": {
     "Data On": {
       "localizations": {
-        "fa": { "stringUnit": { "state": "translated", "value": "داده روشن" } }
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "داده روشن"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "数据开"
+          }
+        }
       }
     },
     "Data Off": {
       "localizations": {
-        "fa": { "stringUnit": { "state": "translated", "value": "داده خاموش" } }
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "داده خاموش"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "数据关"
+          }
+        }
       }
     },
     "Open EasyCall": {
       "localizations": {
-        "fa": { "stringUnit": { "state": "translated", "value": "باز کردن ایزی‌کال" } }
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "باز کردن ایزی‌کال"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "打开 EasyCall"
+          }
+        }
       }
     },
     "See EasyCall status and open Calls or Messages.": {
       "localizations": {
-        "fa": { "stringUnit": { "state": "translated", "value": "وضعیت ایزی‌کال را ببینید و تماس‌ها یا پیام‌ها را باز کنید." } }
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "وضعیت ایزی‌کال را ببینید و تماس‌ها یا پیام‌ها را باز کنید."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "查看 EasyCall 状态，并打开“通话”或“信息”。"
+          }
+        }
       }
     },
     "Mobile data": {
       "localizations": {
-        "fa": { "stringUnit": { "state": "translated", "value": "اینترنت سیم‌کارت" } }
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اینترنت سیم‌کارت"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "移动数据"
+          }
+        }
       }
     },
     "Call": {
       "extractionState": "manual",
       "localizations": {
-        "fa": { "stringUnit": { "state": "translated", "value": "تماس" } }
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تماس"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "通话"
+          }
+        }
       }
     },
     "Message": {
       "extractionState": "manual",
       "localizations": {
-        "fa": { "stringUnit": { "state": "translated", "value": "پیام" } }
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "پیام"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "信息"
+          }
+        }
       }
     },
     "Incoming": {
       "extractionState": "manual",
       "localizations": {
-        "fa": { "stringUnit": { "state": "translated", "value": "ورودی" } }
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ورودی"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "呼入"
+          }
+        }
       }
     },
     "Outgoing": {
       "extractionState": "manual",
       "localizations": {
-        "fa": { "stringUnit": { "state": "translated", "value": "خروجی" } }
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "خروجی"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "呼出"
+          }
+        }
       }
     },
     "Declined": {
       "extractionState": "manual",
       "localizations": {
-        "fa": { "stringUnit": { "state": "translated", "value": "ردشده" } }
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ردشده"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已拒接"
+          }
+        }
       }
     },
     "Missed": {
       "extractionState": "manual",
       "localizations": {
-        "fa": { "stringUnit": { "state": "translated", "value": "بی‌پاسخ" } }
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بی‌پاسخ"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未接"
+          }
+        }
       }
     },
     "Call audio over Wi-Fi": {
-      "localizations": { "fa": { "stringUnit": { "state": "translated", "value": "صدای تماس از طریق Wi-Fi" } } }
+      "localizations": {
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "صدای تماس از طریق Wi-Fi"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "通过 Wi-Fi 的通话音频"
+          }
+        }
+      }
     },
     "Call audio over Bluetooth": {
-      "localizations": { "fa": { "stringUnit": { "state": "translated", "value": "صدای تماس از طریق بلوتوث" } } }
+      "localizations": {
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "صدای تماس از طریق بلوتوث"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "通过蓝牙的通话音频"
+          }
+        }
+      }
     },
     "Recent activity": {
       "extractionState": "manual",
       "localizations": {
-        "fa": { "stringUnit": { "state": "translated", "value": "فعالیت اخیر" } }
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "فعالیت اخیر"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "近期活动"
+          }
+        }
       }
     },
     "Latest": {
       "extractionState": "manual",
       "localizations": {
-        "fa": { "stringUnit": { "state": "translated", "value": "تازه‌ترین" } }
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تازه‌ترین"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最新"
+          }
+        }
       }
     },
     "Second most recent": {
       "extractionState": "manual",
       "localizations": {
-        "fa": { "stringUnit": { "state": "translated", "value": "دومین مورد اخیر" } }
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "دومین مورد اخیر"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "第二新"
+          }
+        }
       }
     },
     "Third most recent": {
       "extractionState": "manual",
       "localizations": {
-        "fa": { "stringUnit": { "state": "translated", "value": "سومین مورد اخیر" } }
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "سومین مورد اخیر"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "第三新"
+          }
+        }
       }
     },
     "Fourth most recent": {
       "extractionState": "manual",
       "localizations": {
-        "fa": { "stringUnit": { "state": "translated", "value": "چهارمین مورد اخیر" } }
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "چهارمین مورد اخیر"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "第四新"
+          }
+        }
       }
     },
     "Fifth most recent": {
       "extractionState": "manual",
       "localizations": {
-        "fa": { "stringUnit": { "state": "translated", "value": "پنجمین مورد اخیر" } }
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "پنجمین مورد اخیر"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "第五新"
+          }
+        }
       }
     },
     "Small Widget": {
       "localizations": {
-        "fa": { "stringUnit": { "state": "translated", "value": "ویجت کوچک" } }
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ویجت کوچک"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "小组件"
+          }
+        }
       }
     },
     "Status": {
       "localizations": {
-        "fa": { "stringUnit": { "state": "translated", "value": "وضعیت" } }
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "وضعیت"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "状态"
+          }
+        }
       }
     },
     "New Calls": {
       "localizations": {
-        "fa": { "stringUnit": { "state": "translated", "value": "تماس‌های جدید" } }
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تماس‌های جدید"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "新通话"
+          }
+        }
       }
     },
     "Unread Messages": {
       "localizations": {
-        "fa": { "stringUnit": { "state": "translated", "value": "پیام‌های خوانده‌نشده" } }
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "پیام‌های خوانده‌نشده"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未读信息"
+          }
+        }
       }
     },
     "Android Cellular Signal": {
       "localizations": {
-        "fa": { "stringUnit": { "state": "translated", "value": "آنتن سیم‌کارت اندروید" } }
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "آنتن سیم‌کارت اندروید"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "安卓蜂窝信号"
+          }
+        }
       }
     },
     "Phone Tools": {
@@ -135,6 +403,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "ابزارهای گوشی"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "手机工具"
           }
         }
       }
@@ -147,6 +421,12 @@
             "state": "translated",
             "value": "روشن کردن اینترنت"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "开启互联网"
+          }
         }
       }
     },
@@ -156,6 +436,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "شبکهٔ موبایل"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "移动网络"
           }
         }
       }
@@ -167,6 +453,12 @@
             "state": "translated",
             "value": "اشتراک اینترنت بلوتوث"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "蓝牙网络共享"
+          }
         }
       }
     },
@@ -176,6 +468,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "حالت هواپیما"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "飞行模式"
           }
         }
       }
@@ -187,6 +485,12 @@
             "state": "translated",
             "value": "پیدا کردن گوشی"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "查找手机"
+          }
         }
       }
     },
@@ -196,6 +500,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "حالت زنگ"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "响铃模式"
           }
         }
       }
@@ -207,6 +517,12 @@
             "state": "translated",
             "value": "کد اپراتور (USSD)"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "运营商代码（USSD）"
+          }
         }
       }
     },
@@ -216,6 +532,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "باز کردن ابزارهای گوشی"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "打开手机工具"
           }
         }
       }
@@ -227,82 +549,253 @@
             "state": "translated",
             "value": "ابزار گوشی"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "手机工具"
+          }
         }
       }
     },
     "EasyCall Hotspot": {
       "localizations": {
-        "fa": { "stringUnit": { "state": "translated", "value": "هات‌اسپات ایزی‌کال" } }
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "هات‌اسپات ایزی‌کال"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "EasyCall 热点"
+          }
+        }
       }
     },
     "Status Unavailable": {
       "localizations": {
-        "fa": { "stringUnit": { "state": "translated", "value": "وضعیت در دسترس نیست" } }
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "وضعیت در دسترس نیست"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "状态不可用"
+          }
+        }
       }
     },
     "See Android connection, hotspot and battery status, and open Calls or Messages.": {
       "localizations": {
-        "fa": { "stringUnit": { "state": "translated", "value": "وضعیت اتصال، هات‌اسپات و باتری اندروید را ببینید و تماس‌ها یا پیام‌ها را باز کنید." } }
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "وضعیت اتصال، هات‌اسپات و باتری اندروید را ببینید و تماس‌ها یا پیام‌ها را باز کنید."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "查看安卓连接、热点和电池状态，并打开“通话”或“信息”。"
+          }
+        }
       }
     },
     "Turn the paired Android hotspot on or off.": {
       "localizations": {
-        "fa": { "stringUnit": { "state": "translated", "value": "هات‌اسپات گوشی اندرویدیِ جفت‌شده را روشن یا خاموش کنید." } }
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "هات‌اسپات گوشی اندرویدیِ جفت‌شده را روشن یا خاموش کنید."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "打开或关闭配对安卓的热点。"
+          }
+        }
       }
     },
     "Open EasyCall and try again.": {
       "localizations": {
-        "fa": { "stringUnit": { "state": "translated", "value": "ایزی‌کال را باز کنید و دوباره تلاش کنید." } }
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ایزی‌کال را باز کنید و دوباره تلاش کنید."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "打开 EasyCall 并重试。"
+          }
+        }
       }
     },
     "Hotspot On": {
       "localizations": {
-        "fa": { "stringUnit": { "state": "translated", "value": "هات‌اسپات روشن است" } }
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "هات‌اسپات روشن است"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "热点已开"
+          }
+        }
       }
     },
     "Hotspot Off": {
       "localizations": {
-        "fa": { "stringUnit": { "state": "translated", "value": "هات‌اسپات خاموش است" } }
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "هات‌اسپات خاموش است"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "热点已关"
+          }
+        }
       }
     },
     "Hotspot Unavailable": {
       "localizations": {
-        "fa": { "stringUnit": { "state": "translated", "value": "وضعیت هات‌اسپات در دسترس نیست" } }
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "وضعیت هات‌اسپات در دسترس نیست"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "热点不可用"
+          }
+        }
       }
     },
     "Hotspot": {
       "localizations": {
-        "fa": { "stringUnit": { "state": "translated", "value": "هات‌اسپات" } }
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "هات‌اسپات"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "热点"
+          }
+        }
       }
     },
     "Android Battery": {
       "localizations": {
-        "fa": { "stringUnit": { "state": "translated", "value": "باتری اندروید" } }
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "باتری اندروید"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "安卓电池"
+          }
+        }
       }
     },
     "Internet": {
       "localizations": {
-        "fa": { "stringUnit": { "state": "translated", "value": "اینترنت" } }
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اینترنت"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "互联网"
+          }
+        }
       }
     },
     "iPhone Bluetooth": {
       "localizations": {
-        "fa": { "stringUnit": { "state": "translated", "value": "بلوتوث آیفون" } }
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بلوتوث آیفون"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone 蓝牙"
+          }
+        }
       }
     },
     "On": {
       "localizations": {
-        "fa": { "stringUnit": { "state": "translated", "value": "روشن" } }
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "روشن"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "开"
+          }
+        }
       }
     },
     "Off": {
       "localizations": {
-        "fa": { "stringUnit": { "state": "translated", "value": "خاموش" } }
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "خاموش"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "关"
+          }
+        }
       }
     },
     "Unavailable": {
       "localizations": {
-        "fa": { "stringUnit": { "state": "translated", "value": "در دسترس نیست" } }
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "در دسترس نیست"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "不可用"
+          }
+        }
       }
     },
     "Calls": {
@@ -313,19 +806,47 @@
             "state": "translated",
             "value": "تماس‌ها"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "通话"
+          }
         }
       }
     },
     "Connected": {
       "extractionState": "manual",
       "localizations": {
-        "fa": { "stringUnit": { "state": "translated", "value": "وصل است" } }
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "وصل است"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已连接"
+          }
+        }
       }
     },
     "Disconnected": {
       "extractionState": "manual",
       "localizations": {
-        "fa": { "stringUnit": { "state": "translated", "value": "قطع است" } }
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "قطع است"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已断开"
+          }
+        }
       }
     },
     "Messages": {
@@ -335,6 +856,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "پیام‌ها"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "信息"
           }
         }
       }
@@ -347,6 +874,12 @@
             "state": "translated",
             "value": "تماس‌ها و پیام‌ها"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "通话与信息"
+          }
         }
       }
     },
@@ -357,6 +890,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "تاریخچهٔ تماس‌ها را در ایزی‌کال یا برنامهٔ پیام‌های آیفون را باز کنید."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "打开 ezcall 的通话记录或 iPhone 的“信息”App。"
           }
         }
       }

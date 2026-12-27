@@ -4,8 +4,24 @@
     "NSLocalNetworkUsageDescription": {
       "extractionState": "manual",
       "localizations": {
-        "en": { "stringUnit": { "state": "translated", "value": "Sync messages, download call recordings, and carry call audio over the local Wi-Fi network with your paired Android." } },
-        "fa": { "stringUnit": { "state": "translated", "value": "پیامک‌ها را همگام کنید، ضبط تماس‌ها را دانلود کنید و صدای تماس را از طریق شبکهٔ محلی وای‌فای با گوشی اندرویدی جفت‌شده منتقل کنید." } }
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sync messages, download call recordings, and carry call audio over the local Wi-Fi network with your paired Android."
+          }
+        },
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "پیامک‌ها را همگام کنید، ضبط تماس‌ها را دانلود کنید و صدای تماس را از طریق شبکهٔ محلی وای‌فای با گوشی اندرویدی جفت‌شده منتقل کنید."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "通过本地 Wi-Fi 网络与配对的安卓手机同步短信、下载通话录音并传输通话音频。"
+          }
+        }
       }
     },
     "NSContactsUsageDescription": {
@@ -21,6 +37,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "مخاطبان آیفون را برای شماره‌گیری و تماس با سیری پیدا کنید و در صورت تمایل، مخاطبان اشتراکی را در گروه EasyCall کپی کنید."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "显示匹配的 iPhone 联系人、为 Siri 通话查找联系人，并可将共享联系人复制到 EasyCall 群组。"
           }
         }
       }
@@ -39,6 +61,12 @@
             "state": "translated",
             "value": "به گوشی اندرویدی وصل شوید تا تماس‌ها، پیامک‌ها و مخاطبانی را که به اشتراک می‌گذارید دریافت کنید."
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "连接到你的安卓手机，接收你共享的通话、短信和联系人。"
+          }
         }
       }
     },
@@ -55,6 +83,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "کد جفت‌سازی را از روی گوشی اندرویدی اسکن کنید."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "扫描安卓手机上的配对码。"
           }
         }
       }
@@ -73,6 +107,12 @@
             "state": "translated",
             "value": "در تماس‌هایی که از طریق گوشی اندرویدی پاسخ می‌دهید یا برقرار می‌کنید، صحبت کنید."
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "通过安卓手机接听或拨打电话时通话。"
+          }
         }
       }
     },
@@ -89,6 +129,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "به Siri اجازه دهید با سیم‌کارت گوشی اندرویدیِ جفت‌شده تماس بگیرد."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "让 Siri 通过配对安卓手机中的 SIM 卡拨打电话。"
           }
         }
       }

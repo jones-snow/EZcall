@@ -196,8 +196,10 @@
         AA0000000000000000000091 /* SiriShortcuts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SiriShortcuts.swift; sourceTree = "<group>"; };
         AA00000000000000000000D1 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/AppShortcuts.strings; sourceTree = "<group>"; };
         AA00000000000000000000D2 /* fa */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = fa; path = fa.lproj/AppShortcuts.strings; sourceTree = "<group>"; };
+        AA00000000000000000000D3 /* zh-Hans */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hans"; path = "zh-Hans.lproj/AppShortcuts.strings"; sourceTree = "<group>"; };
         7C1000000000000000000003 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; name = en; path = en.lproj/AppIntentVocabulary.plist; sourceTree = "<group>"; };
         7C1000000000000000000004 /* fa */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; name = fa; path = fa.lproj/AppIntentVocabulary.plist; sourceTree = "<group>"; };
+        7C1000000000000000000005 /* zh-Hans */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; name = "zh-Hans"; path = "zh-Hans.lproj/AppIntentVocabulary.plist"; sourceTree = "<group>"; };
         AA0000000000000000000095 /* IOSUpdatePolicy.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IOSUpdatePolicy.swift; sourceTree = "<group>"; };
         AA0000000000000000000075 /* ezcallWidgets.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = ezcallWidgets.appex; sourceTree = BUILT_PRODUCTS_DIR; };
         AA0000000000000000000076 /* EzcallWidgets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EzcallWidgets.swift; sourceTree = "<group>"; };
@@ -443,7 +445,7 @@
             compatibilityVersion = "Xcode 14.0";
             developmentRegion = en;
             hasScannedForEncodings = 0;
-            knownRegions = (en, Base, fa,);
+            knownRegions = (en, Base, fa, "zh-Hans",);
             mainGroup = AA0000000000000000000030;
             productRefGroup = AA0000000000000000000032 /* Products */;
             projectDirPath = "";
@@ -612,6 +614,7 @@
             children = (
                 AA00000000000000000000D1 /* en */,
                 AA00000000000000000000D2 /* fa */,
+                AA00000000000000000000D3 /* zh-Hans */,
             );
             name = AppShortcuts.strings;
             sourceTree = "<group>";
@@ -621,6 +624,7 @@
             children = (
                 7C1000000000000000000003 /* en */,
                 7C1000000000000000000004 /* fa */,
+                7C1000000000000000000005 /* zh-Hans */,
             );
             name = AppIntentVocabulary.plist;
             sourceTree = "<group>";

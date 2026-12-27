@@ -1,0 +1,11 @@
+"Android call in ${applicationName}" = "用 ${applicationName} 拨打安卓电话";
+"Android SMS in ${applicationName}" = "用 ${applicationName} 发送安卓短信";
+"Make a call with ${applicationName}" = "用 ${applicationName} 打电话";
+"Send a text with ${applicationName}" = "用 ${applicationName} 发短信";
+"Send an SMS with ${applicationName}" = "用 ${applicationName} 发送短信";
+"Send a message with ${applicationName}" = "用 ${applicationName} 发送信息";
+"Show my missed calls in ${applicationName}" = "在 ${applicationName} 中显示我的未接来电";
+"Call back my last missed call with ${applicationName}" = "用 ${applicationName} 回拨我最近的未接来电";
+"Check my Android connection with ${applicationName}" = "用 ${applicationName} 检查我的安卓连接";
+"Find ${contact} in ${applicationName}" = "在 ${applicationName} 中查找 ${contact}";
+"Find a contact in ${applicationName}" = "在 ${applicationName} 中查找联系人";
