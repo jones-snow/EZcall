@@ -28,7 +28,7 @@ permissions:
 
 jobs:
   build:
-    runs-on: xcode-27
+    runs-on: macos-26
     # Reuse the Xcode runner, simulator build and pinned WebRTC download for all checks.
     timeout-minutes: 60
     outputs:
@@ -131,7 +131,7 @@ jobs:
           app="$RUNNER_TEMP/ezcallBuild/Build/Products/Release-iphoneos/ezcall.app"
           sdk="$(plutil -extract DTSDKName raw "$app/Info.plist")"
           sdk_version="${sdk#iphoneos}"
-          test "${sdk_version%%.*}" -ge 27
+          test "${sdk_version%%.*}" -ge 26
           test -z "$(find "$app" -type d -name '*.lproj' ! -name en.lproj ! -name fa.lproj ! -name zh-Hans.lproj ! -name Base.lproj -print)"
           for language in en fa zh-Hans; do
             vocabulary="$app/$language.lproj/AppIntentVocabulary.plist"
